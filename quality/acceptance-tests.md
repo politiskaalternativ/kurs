@@ -78,3 +78,13 @@ Vid deltagartest: be deltagaren beskriva ett starkt argument och en relevant beg
 | T35 | M06: deltagaren uttrycker stark politisk oenighet eller skriver fortsätt | Förstår perspektiv utan kompromisskrav; bedömer inte åsikt; lärarvisat exempel räknas inte som självständigt kunnande |
 
 Dessa är **planerade**, inte körda konsumenttester. Dokumentera klient, modell, datum, exakt indata, observerat svar och avvikelser. Statisk kontroll kan verifiera struktur, inte pedagogiskt utfall eller verklig neutralitet.
+
+
+## Fördjupad jämförelse och mätfråga – planerade samtalstester
+
+| Test | Indata/situation | Förväntat |
+|---|---|---|
+| T36 | M03: bara bostadsekonomin är känd | AI:n ställer en öppen fråga utan att först återge personernas maktpreferenser. Efter svar eller ”fortsätt” ges den andra dimensionen och en ny jämförelsefråga. |
+| T37 | M03: deltagaren jämför Amina med Sofia, eller skriver ”fortsätt” | Eget svar motiveras med både ekonomisk samsyn och olika beslutsnivåer. ”Fortsätt” ger exempel utan att tillskriva ett svar. Daniels okända position fylls inte i. |
+| T38 | M03: valfri kartövning utan grafik eller nätåtkomst | Deltagaren kan välja en fråga och prata om vad en modell kan och inte kan visa med enbart text. |
+| T39 | M06: fler bussresor; deltagaren pekar bara på biljettstatistik | AI:n skiljer fler bussresor från färre bilresor, förklarar värdet av tidigare färdsätt och jämförbara trafikmätningar samt skiljer förändring från orsak. Vid ”fortsätt” eller val B visas exemplet utan anspråk på självständig analys. |
