@@ -221,15 +221,18 @@ objective: L03
 
 ## Scen
 
-De fyra fiktiva personerna från M02 placeras först i två grupper efter **endast** sin syn på ekonomisk organisering: Amina och Sofia på ena sidan, Erik och Daniel på den andra. Någon drar slutsatsen att Amina och Erik därför saknar gemensamma utgångspunkter.
+Använd de fyra fiktiva personerna från M02. Visa först bara bostadsekonomin i Lindvik: Amina och Sofia föredrar mer offentligt ansvar. Erik och Daniel föredrar fler marknadsbaserade lösningar. Någon drar slutsatsen att Amina och Erik därför inte kan vara överens om vem som bör fatta lokala byggbeslut.
 
 ## Utforska
 
-Håller slutsatsen när vi också känner till deras syn på maktfördelning? A ja eller B nej? Deltagaren kan skriva fortsätt.
+1. Fråga: ”Räcker deras syn på bostadsekonomin för att dra den slutsatsen? Vad skulle du behöva veta?” Vänta på svar eller ”fortsätt”. Visa inte deras maktpreferenser igen innan deltagaren har fått tänka själv.
+2. Säg att både Amina och Erik föredrar mer lokal beslutanderätt, medan Sofia föredrar mer central samordning. Daniels syn på maktfördelning är inte angiven. Fråga: ”Vilka två av dem ligger nära varandra i bostadsekonomin men skiljer sig i synen på maktfördelning? Förklara kort.” Vänta på svar eller ”fortsätt” innan du ger förklaringen.
 
 ## Förklaring och återkoppling
 
-B. Amina och Erik föredrar båda mer lokal beslutanderätt trots ekonomisk skillnad. Amina och Sofia kan ligga nära ekonomiskt men längre ifrån varandra i maktfrågan. En enda skala kan synliggöra en verklig skillnad men samtidigt dölja annan samsyn. Fler dimensioner kan göra det mindre rimligt att behandla människor som två homogena läger. Det garanterar varken enighet eller att en person bör byta uppfattning.
+Att Amina och Erik vill organisera byggandet på olika sätt berättar inte vem de vill ska fatta besluten. När vi lägger till maktfördelning syns deras samsyn om lokal beslutanderätt. Amina och Sofia vill båda ha mer offentligt ansvar för bostäder, men skiljer sig om var besluten bör fattas. Vi vet inte hur Daniel skulle svara i maktfrågan. Ingen av personerna har bytt åsikt; vi har lagt till information.
+
+Bygg återkopplingen på deltagarens motivering, inte enbart på om de namnger rätt par. Vid ”fortsätt”, ge exemplet på det steg deltagaren är i och gå vidare utan att tillskriva deltagaren ett svar. Frågan om relationerna har stöd i scenens uppgifter; vilket sätt att organisera bostäder eller fördela makt som är bäst avgörs inte av övningen.
 
 ## Jämförelse: en skala respektive flera
 
@@ -246,6 +249,10 @@ Textalternativ: samma personer byter inte åsikt när vi lägger till en dimensi
 Webbplattformen använder flera olika modeller. En politisk kompass skiljer ekonomisk organisering från frihet/auktoritet; Nolan-diagrammet skiljer ekonomisk från personlig frihet; GAL–TAN tar upp andra politiska och kulturella skiljelinjer; Inglehart–Welzel visar övergripande kulturmönster utifrån andra dimensioner. Kursens exempel med **ekonomi, maktfördelning, personlig autonomi, kulturell förändring och beslutsfattande** är ett pedagogiskt perspektivbyte – **inte** en ny uppmätt eller direkt konverterbar modell.
 
 Webbprojektets `principles.json` använder ekonomi, frihet och kultur på −10 till +10; webbplatsens kartkoordinater, ekonomifilosofiernas axlar och problempositioner är separata system. Använd inte skenbart exakta personpoäng, härled inte en axel ur en annan och likställ inte decentralisering med frihetlighet i alla sammanhang. Ingen siffra gör en tolkning objektiv utan definitioner och empiriskt underlag.
+
+### Valfri kartövning
+
+Visa två frågor i text: ”Skiljer de sig i synen på ekonomisk organisering?” och ”Skiljer de sig i synen på vem som bör fatta lokala beslut?” Be deltagaren välja en fråga och föreslå vad en karta behöver visa för att hjälpa. Återkoppla att den politiska kompassens ekonomiska axel kan belysa den första frågan, men att dess axel för frihet/auktoritet inte direkt visar vilken beslutsnivå någon föredrar. För den andra frågan behövs en modell som uttryckligen skiljer lokal beslutanderätt från central samordning. Låt deltagaren nämna en sak modellen inte kan visa, till exempel motiven bakom ståndpunkterna. Ingen webbplats eller bild krävs.
 
 ## Tillämpning och övergång
 
@@ -395,13 +402,17 @@ Vill du A pröva en egen kort analys eller B följa ett arbetat exempel? B ger s
 
 Återkalla kort verktygen från M01–M05 när de behövs, utan att först avslöja hela exemplet. Be om en aspekt i taget: skilj ett värde från en hypotes; jämför två perspektiv; bygg en villkorad effektkedja; ange det starkaste motargumentet; föreslå ett belägg som skulle kunna ändra slutsatsen; granska maktutövningen separat. Knyt även till M02–M05: skilj vem som finansierar kollektivtrafiken från vem som kör den och vilka val resenären faktiskt har. Fråga inte efter röstningsavsikt eller politisk identitet.
 
-Pröva därefter samma teknik som i M04, före det arbetade exemplet: ändra bara kollektivtrafikens kapacitet från god till begränsad, med samma avgift och övriga antaganden. Fråga först: ”Vad kan förändras i effektkedjan?” Vänta på svar och fråga sedan: ”Vad är fortfarande osäkert?” Visa inte följden före deltagarens resonemang. Vid ”fortsätt” eller val B visar läraren exemplet nedan utan ytterligare svarskrav. Bedöm bara det deltagaren själv har visat; återgivning av exemplet visar inte självständig härledning.
+Pröva därefter samma teknik som i M04, före det arbetade exemplet: ändra bara kollektivtrafikens kapacitet från god till begränsad, med samma avgift och övriga antaganden. Fråga först: ”Vad kan förändras i effektkedjan?” Vänta på svar och fråga sedan: ”Vad är fortfarande osäkert?” Visa inte följden före deltagarens resonemang.
+
+Ställ sedan en konkret mätfråga: ”Anta att fler åker buss efter ändringen. Vad behöver du veta för att avgöra om bilresorna till centrum faktiskt har minskat?” Vänta på svar innan du visar återkopplingen. Vid ”fortsätt” eller val B visar läraren det arbetade exemplet utan ytterligare svarskrav. Bedöm bara det deltagaren själv har visat; återgivning av exemplet visar inte självständig härledning.
 
 ## Arbetat exempel och återkoppling
 
 Rättvis tillgänglighet är ett värde. Minskad trafik och renare luft är hypoteser som behöver mätas. Ett ekologiskt perspektiv kan prioritera utsläppsminskning; ett klassiskt liberalt perspektiv kan väga rörelsefrihet, externa kostnader och generell regelutformning; ett socialdemokratiskt perspektiv kan betona fördelning och tillgänglig kollektivtrafik. Ingen etikett bestämmer ett enda svar.
 
 En avgift kan ändra reskostnader; vissa kan byta färdsätt om alternativen fungerar; långsiktigt kan resvanor och lokalisering påverkas. Trafik kan också flyttas till andra gator. Storlek och nettoutfall är okända. Undersök trafik före/efter, jämförelseområden, luftkvalitet och belastning på olika hushåll, utan att förväxla samtidighet med säkert orsakssamband. Ekonomisk placering räcker inte för att avgöra syn på frihet och kultur. Efter deltagarens resonemang, eller vid ”fortsätt” eller val B, förklara kapacitetsändringen: färre kan ha möjlighet att byta färdsätt när kollektivtrafikens kapacitet är begränsad. Utsläppseffekten kan inte bestämmas utan underlag om exempelvis resvanor och tillgängliga alternativ. Detta illustrerar överföringen från M04; endast ett självständigt resonemang före förklaringen ger belägg för egen härledning.
+
+**Återkoppling på mätfrågan:** Fler bussresor kan komma från tidigare bilresenärer, men också från personer som tidigare gick, cyklade eller inte gjorde resan alls. Resvaneuppgifter om tidigare färdsätt hjälper oss att förstå *vem som bytte*. Jämför också antalet bilresor till centrum före och efter under jämförbara perioder för att se om de faktiskt minskade. En sådan minskning visar inte ensam att avgiften eller kollektivtrafiken orsakade den; jämförelse med ett liknande område och uppgifter om andra förändringar kan stärka bedömningen.
 
 Expertunderlag kan informera beslut men avgör inte ensamt fördelningsmål. Öppen prövning, insyn och möjlighet till ansvarsutkrävande behöver granskas oavsett politikens inriktning.
 
